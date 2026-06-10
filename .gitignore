@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+frames/
+test_frames/
+test_frames_strict/
+frames_*/
+calib_*/
+all_frames/
+
+.DS_Store
+Thumbs.db
